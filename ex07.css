@@ -1,0 +1,15 @@
+.menu > li{
+  color: blue;
+}
+.menu li li {
+  color: black;
+}
+.menu > li {
+  color: blue;
+  border: 1px solid blue;
+  padding: 5px;
+  margin-bottom: 5px;
+}
+.info > p{
+  background-color: yellow;
+}
